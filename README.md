@@ -6,7 +6,7 @@
 - **Подбор и обучение бизнес-ассистентов с ИИ:** [assist.hrvision.by](https://assist.hrvision.by)
 - **Интерактивный симулятор найма для CEO:** [ceo-hiring-game.vercel.app](https://ceo-hiring-game.vercel.app)
 - **Instagram:** [@hr.vision.by](https://instagram.com/hr.vision.by)
-
+- **Публикации в СМИ:** [Читать на ProBusiness](https://probusiness.io/management/13946-poterya-kontrolya-v-sobstvennoy-zhe-kompanii-chto-delat-kogda-70-sotrudnikov-generiruyut-khaos-i-vsego-10-tysyach-rubley-pribyli.html)
 ---
 
 ## Чем мы занимаемся
